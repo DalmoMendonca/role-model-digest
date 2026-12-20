@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://digest.hiredalmo.com/sitemap.xml
+Sitemap: https://digest.dalmo.ai/sitemap.xml

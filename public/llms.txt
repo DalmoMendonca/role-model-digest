@@ -1,0 +1,6 @@
+# Role Model Digest — Weekly AI-Curated Updates
+
+Follow a role model’s public activity through curated weekly reports.
+
+- [Application](https://digest.dalmo.ai/)
+- [Project collection](https://dalmo.ai/projects/)
